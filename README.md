@@ -1,8 +1,12 @@
-# Coo-AutoClicker 🎯🤖
-
-**Browser-Automatisierung mit präziser Koordinaten-Steuerung**
-
-Ein leistungsstarker Tampermonkey/Greasemonkey Userscript für automatisierte Klicks auf Webseiten mit einstellbaren Parametern.
+<div align="center">
+  <img src="logo.png" alt="Coo-AutoClicker Logo" width="200"/>
+  
+  # Coo-AutoClicker 🎯🤖
+  
+  **Browser-Automatisierung mit präziser Koordinaten-Steuerung**
+  
+  Ein leistungsstarker Tampermonkey/Greasemonkey Userscript für automatisierte Klicks auf Webseiten mit einstellbaren Parametern.
+</div>
 
 ---
 
