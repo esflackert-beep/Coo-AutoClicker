@@ -15,7 +15,7 @@
 - 🎯 **Präzise Koordinaten-Auswahl** - Klicke auf beliebige Stelle und speichere die Position
 - 🔢 **ClickCount** - Anzahl der Klicks pro Zyklus einstellbar
 - ⏱️ **Intervall** - Zeitabstand zwischen einzelnen Klicks (in Millisekunden)
-- 🔄 **Cycle-Time** - Wie oft der gesamte Klick-Zyklus wiederholt wird
+- 🔄 **Cycle-Time** - Wartezeit bis zur Wiederholung des Klick-Zyklus
 - 💾 **Automatisches Speichern** - Alle Einstellungen werden im Browser gespeichert
 - 🎨 **Retro Matrix-Style GUI** - Verschiebbare Oberfläche mit Hacker-Ästhetik
 - 🧪 **Test-Funktion** - Teste deine Koordinaten bevor du startest
@@ -57,7 +57,7 @@
 **Eingabefelder:**
 - **ClickCount**: Anzahl Klicks pro Zyklus (z.B. 5)
 - **Intervall (ms)**: Pause zwischen Klicks (z.B. 400ms = 0.4s)
-- **Cycle (ms)**: Wie oft Zyklus wiederholt wird (z.B. 120000ms = 2min)
+- **Cycle (ms)**: Wartezeit bis der Zyklus wiederholt wird (z.B. 120000ms = 2min)
 
 **Buttons:**
 1. **Koordinaten setzen** - Klicke danach auf gewünschte Stelle
